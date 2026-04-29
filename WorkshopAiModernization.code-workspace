@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "workshop"
+		}
+    ],
+    "settings": {
+        "files.encoding": "iso88591",
+        "files.exclude": {
+            "**/*.r": true
+        }
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "AI Modernization",
+  "version": "1.0",
+  "oeversion": "12.8",
+  "graphicalMode": true,
+  "charset": "iso8859-1",
+  "buildPath": [
+    {
+      "type": "source",
+      "path": "Sports2000",
+      "xref": "../xref"
+    },
+    {
+      "type": "propath",
+      "path": "${DLC}"
+    },
+    {
+      "type": "propath",
+      "path": "${DLC}\\src"
+    },
+    {
+      "type": "propath",
+      "path": "${DLC}\\gui"
+    }
+  ],
+  "dbConnections": [
+    {
+      "name": "sports2000",
+      "schemaFile": "df/sports2000.df",
+      "connect": "-db ../db/sports2000 -RO",
+      "aliases": []
+    }
+  ]
+}
