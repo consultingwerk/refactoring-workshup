@@ -1,4 +1,4 @@
-# Prompts für Workshop Modernisierung von OpenEdge-Anwendungen ? technische Strategien mit KI-Unterstützung
+# Prompts für Workshop Modernisierung von OpenEdge-Anwendungen - technische Strategien mit KI-Unterstützung
 
 ## 1. Verlagerung des Trigger Codes in eine externe Prozedur
 
